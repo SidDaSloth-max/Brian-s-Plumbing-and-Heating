@@ -1,3 +1,9 @@
+# old domain -> new domain
+https://briansplumbing.net/* https://briansplumbingheating.com/:splat 301!
+http://briansplumbing.net/* https://briansplumbingheating.com/:splat 301!
+https://www.briansplumbing.net/* https://briansplumbingheating.com/:splat 301!
+http://www.briansplumbing.net/* https://briansplumbingheating.com/:splat 301!
+
 # lead tracking
 /track.js https://ai-receptionist-fawn-seven.vercel.app/track.js 200!
 /t https://ai-receptionist-fawn-seven.vercel.app/t 200!
