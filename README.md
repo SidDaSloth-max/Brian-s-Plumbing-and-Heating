@@ -1,6 +1,6 @@
 # Brian's Plumbing and Heating
 
-Static website for Brian's Plumbing and Heating (148 Manor Dr, Libby, MT 59923, (206) 427-2219).
+Static website for Brian's Plumbing and Heating (148 Manor Dr, Libby, MT 59923, (406) 291-1493).
 Live at https://briansplumbingheating.com/
 
 Plain HTML, CSS and JavaScript. There is no build step and no dependencies.

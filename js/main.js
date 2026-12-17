@@ -327,19 +327,19 @@ function initAll() {
     'contactFormEl',
     'contactFormStatus',
     "Thank you! Your message has been sent — I'll be in touch soon.",
-    'Something went wrong sending your message. Please call (206) 427-2219 instead.'
+    'Something went wrong sending your message. Please call (406) 291-1493 instead.'
   );
   initNetlifyForm(
     'quoteFormEl',
     'quoteFormStatus',
     "Thank you! Your request has been sent — I'll be in touch soon.",
-    'Something went wrong sending your request. Please call (206) 427-2219 instead.'
+    'Something went wrong sending your request. Please call (406) 291-1493 instead.'
   );
   initNetlifyForm(
     'feedbackFormEl',
     'feedbackFormStatus',
     "Thanks for letting me know — I'll take a look.",
-    'Something went wrong sending your feedback. Please call (206) 427-2219 instead.'
+    'Something went wrong sending your feedback. Please call (406) 291-1493 instead.'
   );
 }
 
